@@ -112,7 +112,7 @@ class Rational:
         pass
     def test_2(self,other):
         if not isinstance(other, (int, Rational)):
-            raise TypeError("Операнд справа должен иметь тип int или Rational")
+            raise ValueError("Операнд справа должен иметь тип int или Rational")
 
 
 
